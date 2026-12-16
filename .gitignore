@@ -1,0 +1,44 @@
+#
+*app
+
+# File
+account_information.R
+functions/passwords.R
+
+
+# Directories
+code/old
+code/Columbia
+code/Australia
+raw/old
+figures/
+results/
+master/
+data/mexico_map
+data/map_spain_provinces
+data/map_data
+data/germany_map
+data/france_map
+data/colombia_map
+.idea
+raw/US_states_ASFR.rda
+raw/US_states_pop.rda
+raw/final_fertility_development.csv
+old/
+
+# File types
+*.html
+*.tex
+*.pdf
+*handbooks
+*pdf
+*tex
+*.Rda
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.rds
+.xlsx
+
+*exposure*
